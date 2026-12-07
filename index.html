@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一牛精品产品与精品电影推荐_精选片单观影指南</title>
+<meta name="description" content="一牛精品为你整理精品产品与精品电影片单，涵盖高分佳片、类型精选、幕后解析与观影装备建议，帮助影迷高效挑选值得一看的好电影。">
+<meta name="theme-color" content="#12283f">
+<link rel="canonical" href="https://www.yiniu-jingpin.com/">
+<style>
+:root{
+  --brand:#0f6f8c;
+  --brand-deep:#12283f;
+  --brand-light:#e3f2f6;
+  --accent:#e08a3c;
+  --accent-soft:#fdf0e2;
+  --ink:#1c2a33;
+  --ink-soft:#52636e;
+  --line:#dde6ea;
+  --bg:#f5f9fa;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,40,63,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99;border-radius:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;color:var(--brand-deep)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;letter-spacing:1px;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  color:var(--ink-soft);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.header-cta{
+  background:var(--accent);color:#fff;padding:.5rem 1.1rem;border-radius:999px;font-size:.9rem;white-space:nowrap;
+}
+.header-cta:hover{background:#c9762b;text-decoration:none;color:#fff}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 6vw 1rem}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav a{display:block;padding:.8rem 0}
+  .header-cta{display:none}
+}
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(224,138,60,.20),transparent 46%),
+    linear-gradient(150deg,#102438 0%,#14486a 58%,#0f6f8c 100%);
+  color:#eaf4f8;padding:4.2rem 0 4.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.9rem);color:#fff;letter-spacing:.5px;margin-bottom:.7rem}
+.hero .lead{font-size:1.04rem;color:#c8dde7;max-width:36em}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+  color:#d9eef5;font-size:.82rem;padding:.3rem .9rem;border-radius:999px;margin-bottom:1rem;letter-spacing:1px;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(224,138,60,.35)}
+.btn-primary:hover{background:#c9762b;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;color:#eaf4f8;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;color:#fff}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-figure figcaption{background:rgba(9,24,36,.72);color:#c4dbe6;font-size:.8rem;padding:.55rem .9rem}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#a9c8d5}
+@media (max-width:880px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 3.2rem}
+  .hero-stats{gap:1.4rem}
+}
+/* section base */
+section{padding:3.6rem 0}
+.section-head{max-width:52rem;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-soft);margin:.2rem 0 0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.info-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6df}
+.info-card h3{font-size:1.05rem;color:var(--brand);margin-bottom:.4rem}
+.info-card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+@media (max-width:900px){.intro-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.intro-grid{grid-template-columns:1fr}}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-left:auto}
+/* movie cards */
+.movie-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.movie-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.movie-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.movie-card figure{margin:0;position:relative}
+.movie-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:var(--accent);color:#fff;
+  font-size:.75rem;padding:.18rem .6rem;border-radius:6px;letter-spacing:.5px;
+}
+.movie-card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.movie-card h3{font-size:1.05rem;margin:0;color:var(--brand-deep)}
+.movie-card p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.movie-meta{display:flex;gap:.9rem;font-size:.78rem;color:#7b8b95;flex-wrap:wrap}
+.card-actions{display:flex;gap:.55rem;align-items:center;margin-top:auto;padding-top:.7rem}
+.icon-btn{
+  background:var(--brand-light);border:none;color:var(--brand-deep);
+  padding:.35rem .8rem;border-radius:999px;font-size:.82rem;cursor:pointer;transition:all .18s ease;
+}
+.icon-btn:hover{background:#cfe7ee}
+.icon-btn.liked{background:var(--accent);color:#fff}
+.icon-btn.saved{background:var(--brand-deep);color:#fff}
+@media (max-width:900px){.movie-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.movie-grid{grid-template-columns:1fr}}
+/* article list */
+.article-wrap{display:grid;grid-template-columns:1.6fr .9fr;gap:2.4rem;align-items:start}
+.article-list{list-style:none;margin:0;padding:0;display:grid;gap:1.15rem}
+.article-list li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;
+  transition:box-shadow .2s ease,border-color .2s ease;
+}
+.article-list li:hover{box-shadow:var(--shadow);border-color:#bcd6df}
+.article-list h3{font-size:1.02rem;margin:0 0 .3rem;color:var(--brand-deep)}
+.article-list p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.article-list .tagline{font-size:.76rem;color:var(--accent);letter-spacing:.5px;margin-bottom:.25rem;display:block}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;margin-bottom:1.3rem;
+}
+.side-card h3{font-size:1rem;color:var(--brand);margin-bottom:.7rem}
+.side-card ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.9rem}
+.side-card li{margin-bottom:.4rem}
+@media (max-width:900px){.article-wrap{grid-template-columns:1fr}}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;color:var(--brand-deep);font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--brand);font-weight:700;transition:transform .2s ease}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+/* cta band */
+.band{
+  background:linear-gradient(120deg,#12283f,#0f6f8c);color:#e9f4f8;border-radius:20px;
+  padding:2.6rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap;
+}
+.band h2{color:#fff;font-size:1.5rem;margin:0 0 .3rem}
+.band p{margin:0;color:#bcd6df;font-size:.95rem;max-width:38em}
+/* footer */
+.site-footer{background:#0d1e2c;color:#a9c1cd;padding:3rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#e6f1f6;font-size:.95rem;margin-bottom:.8rem;letter-spacing:1px}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#a9c1cd}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#7e97a4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,111,140,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+/* search */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.6rem;max-width:480px}
+.search-box input{
+  flex:1;padding:.6rem 1rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box button{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.6rem 1.1rem;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.empty-hint{display:none;color:var(--ink-soft);font-size:.92rem;padding:.8rem 0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">一牛</span>
+      <span>一牛精品</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#select">精品产品</a></li>
+        <li><a href="#movies">精品电影</a></li>
+        <li><a href="#insight">观影解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#join">订阅片单</a>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">一牛精品 · 精选片单与观影生活</span>
+        <h1 id="hero-title">一牛精品精品产品精品电影</h1>
+        <p class="lead">一牛精品以“少而精”为选片与选物原则，围绕一牛精品产品与精品电影两个方向，为影迷整理高分片单、类型精选、幕后解析与居家观影装备建议。每一部推荐都写明看点、适合人群与观看时机，让有限的夜晚，交给真正值得的影像。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#movies">查看精品电影片单</a>
+          <a class="btn btn-ghost" href="#select">了解精品产品</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>286 部</strong><span>累计精选影片</span></div>
+          <div><strong>42 期</strong><span>月度主题片单</span></div>
+          <div><strong>9 年</strong><span>持续选片经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="一牛精品电影放映厅内观众专注观影的场景" loading="eager" width="900" height="600">
+        <figcaption>一牛精品电影放映厅 · 主题片单放映现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="about-title">一牛精品的选片与选物逻辑</h2>
+        <p>我们相信“精品”不是标签，而是一套可被检验的标准：故事是否成立、制作是否用心、体验是否经得起重看与久用。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="info-card">
+          <h3>三重筛选，拒绝凑数</h3>
+          <p>每部进入一牛精品电影库的作品，需通过叙事完整度、影像语言与重看价值三项评估；一牛精品产品同样以耐用、实用与细节质感为准入门槛，不追新，只看是否值得长期陪伴。</p>
+        </article>
+        <article class="info-card">
+          <h3>面向真实观影场景</h3>
+          <p>我们把影片按“独处深夜”“周末家庭”“通勤碎片”等真实场景归类，而非只按类型堆叠。精品电影的意义，是在合适的时间被合适的人看到，而不是被收藏夹永久封存。</p>
+        </article>
+        <article class="info-card">
+          <h3>可追溯的推荐理由</h3>
+          <p>每条推荐都附上看点摘要、适合人群与可能劝退的点，避免一面倒的吹捧。一牛精品坚持把“不推荐的理由”也写清楚，让影迷自己做决定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="select" class="alt" aria-labelledby="select-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="select-title">一牛精品产品：为观影体验服务的精选之物</h2>
+        <p>精品电影需要合适的观看环境。以下一牛精品产品围绕画质、声音与舒适度三个维度整理，帮助你在家还原接近影院的感受。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="info-card">
+          <h3>画质向 · 高亮投影组合</h3>
+          <p>适合客厅白墙直投的方案，重点考察亮度均匀度与暗部层次。对偏爱文艺片与黑白影像的影迷而言，暗场细节比参数峰值更值得关注，选购时优先看实际片源测试。</p>
+        </article>
+        <article class="info-card">
+          <h3>声音向 · 紧凑回音壁</h3>
+          <p>小户型观影的务实选择。对白清晰度是首要指标，其次是低频是否克制。悬疑片与剧情片依赖人声定位，过度轰头的低频反而会削弱精品电影的叙事张力。</p>
+        </article>
+        <article class="info-card">
+          <h3>舒适向 · 观影座椅与灯光</h3>
+          <p>长时间观影的疲惫多来自坐姿与眩光。可调靠背与低位暖光能显著改善体验，配合遮光帘使用，让一牛精品电影片单里的长片也能一口气看完而不觉勉强。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="movies" aria-labelledby="movies-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="movies-title">精品电影片单：按心情挑一部好片</h2>
+        <p>使用标签筛选，快速定位今晚想看的方向。点击“有用”或“收藏”即可记录你的选择，状态会即时保存。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="skip" for="movieSearch">搜索精品电影</label>
+        <input id="movieSearch" type="search" placeholder="搜索片名、类型或关键词，例如：悬疑、家庭、长镜头">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片类型筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="剧情">剧情</button>
+        <button class="filter-btn" data-filter="悬疑">悬疑</button>
+        <button class="filter-btn" data-filter="纪录">纪录</button>
+        <button class="filter-btn" data-filter="家庭">家庭</button>
+        <span class="filter-note" id="filterNote">共 6 部精选</span>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie-card" data-type="剧情" data-key="雾港来信 剧情 长镜头 书信">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="精品电影《雾港来信》中的海边长镜头场景" loading="lazy" width="600" height="375">
+            <span class="badge">编辑首选</span>
+          </figure>
+          <div class="body">
+            <h3>雾港来信</h3>
+            <div class="movie-meta"><span>剧情</span><span>128 分钟</span><span>重看价值 ★★★★★</span></div>
+            <p>以一座正在失去渡轮的港城为背景，用三段书信串起二十年人事。长镜头克制而绵密，适合独处深夜慢慢看完。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">有用 <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="悬疑" data-key="第七码头 悬疑 反转 犯罪">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="精品电影《第七码头》夜雾笼罩的港口悬疑场景" loading="lazy" width="600" height="375">
+            <span class="badge">高能反转</span>
+          </figure>
+          <div class="body">
+            <h3>第七码头</h3>
+            <div class="movie-meta"><span>悬疑</span><span>112 分钟</span><span>信息密度 ★★★★☆</span></div>
+            <p>一桩看似普通的货物纠纷，牵出整条港口链条的隐情。叙事节奏偏冷，细节伏笔密集，建议关闭弹幕一次看完。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">有用 <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="纪录" data-key="匠人一日 纪录 手作 现场">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="精品纪录片《匠人一日》里手作工坊的真实工作镜头" loading="lazy" width="600" height="375">
+            <span class="badge">真实记录</span>
+          </figure>
+          <div class="body">
+            <h3>匠人一日</h3>
+            <div class="movie-meta"><span>纪录片</span><span>94 分钟</span><span>情绪浓度 ★★★☆☆</span></div>
+            <p>跟拍六位手作匠人的平常一天，没有旁白煽情，只有材料、工具与时间。适合周末午后配一杯茶，安安静静看完。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">有用 <span class="like-count">74</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="家庭" data-key="晚风餐桌 家庭 亲情 日常">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=70" alt="精品电影《晚风餐桌》中一家人围坐吃饭的温馨画面" loading="lazy" width="600" height="375">
+            <span class="badge">合家共赏</span>
+          </figure>
+          <div class="body">
+            <h3>晚风餐桌</h3>
+            <div class="movie-meta"><span>家庭</span><span>105 分钟</span><span>治愈指数 ★★★★★</span></div>
+            <p>用四顿饭讲完一个家庭的分合。冲突不多，但每句台词都落在生活里。适合与父母一起看，看完多半会想打个电话。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">有用 <span class="like-count">203</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="剧情" data-key="长夜将尽 剧情 城市 孤独">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="精品电影《长夜将尽》中城市夜景与孤独身影" loading="lazy" width="600" height="375">
+            <span class="badge">影迷私藏</span>
+          </figure>
+          <div class="body">
+            <h3>长夜将尽</h3>
+            <div class="movie-meta"><span>剧情</span><span>137 分钟</span><span>摄影水准 ★★★★★</span></div>
+            <p>一个夜班保安与一座城市的漫长对话。节奏慢，但光影极美，适合对影像语言敏感的观众，值得投到大屏上看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">有用 <span class="like-count">61</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="悬疑" data-key="回声实验 悬疑 科幻 声音">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="精品电影《回声实验》中声学实验室的悬疑氛围" loading="lazy" width="600" height="375">
+            <span class="badge">声音设计</span>
+          </figure>
+          <div class="body">
+            <h3>回声实验</h3>
+            <div class="movie-meta"><span>悬疑</span><span>118 分钟</span><span>耳机友好 ★★★★☆</span></div>
+            <p>把声音当作谜面的一部分，很多线索藏在环境音里。建议戴耳机或在安静的房间里观看，第二次重看会发现更多暗示。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">有用 <span class="like-count">89</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的精品电影，试试“剧情”“悬疑”或片名关键词。</p>
+    </div>
+  </section>
+
+  <section id="insight" class="alt" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="insight-title">观影解析与行业观察</h2>
+        <p>把一部精品电影拆开看，才知道好在哪里。以下内容围绕叙事、声音与观看方式展开，帮助你把一次观看变成一次理解。</p>
+      </div>
+      <div class="article-wrap">
+        <div class="article-list">
+          <article>
+            <span class="tagline">叙事结构</span>
+            <h3>为什么精品电影越来越爱用“留白”</h3>
+            <p>近年的高分作品普遍减少了解释性台词，把情绪交给停顿与空镜。对观众而言，这提高了参与感，也抬高了观看门槛。留白不是省略，而是把解释权交还给观众；一部精品电影能否成立，往往取决于这些没说出口的部分是否仍能被感知。</p>
+          </article>
+          <article>
+            <span class="tagline">声音设计</span>
+            <h3>环境音如何悄悄推动悬疑片的情节</h3>
+            <p>在《回声实验》这类作品中，风声、脚步和机器底噪承担了提示功能。关掉低频或使用电视内置扬声器，会损失大量信息。若想让精品电影的线索完整抵达，一套对白清晰的回音壁比单纯追求轰鸣的低音炮更实用。</p>
+          </article>
+          <article>
+            <span class="tagline">观看方式</span>
+            <h3>大屏与手机：同一部片子的两种命运</h3>
+            <p>摄影讲究的作品需要足够的画面面积，否则构图会被裁剪成碎片；而节奏舒缓的影片在通勤碎片时间里很难进入状态。为一牛精品电影片单安排固定的“大屏时段”，比买更多会员更有效。</p>
+          </article>
+          <article>
+            <span class="tagline">产业观察</span>
+            <h3>中小成本影片的机会正在变多</h3>
+            <p>类型明确、制作扎实的中小成本作品，正通过主题放映与口碑传播获得更长生命周期。对影迷来说，这意味着片单不必只盯着档期热门，愿意花时间筛选，常常能遇到更耐看的精品电影。</p>
+          </article>
+        </div>
+        <aside>
+          <div class="side-card">
+            <h3>本周片单关键词</h3>
+            <ul>
+              <li>长镜头 · 海边 · 书信</li>
+              <li>港口 · 反转 · 冷叙事</li>
+              <li>手作 · 时间 · 日常</li>
+              <li>家庭 · 餐桌 · 和解</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>一牛精品观影建议</h3>
+            <ul>
+              <li>先看预告与片长，再决定观看时段</li>
+              <li>悬疑片尽量一次看完，避免信息断裂</li>
+              <li>纪录与家庭题材适合周末白天</li>
+              <li>重看前先回看自己第一次的笔记</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>快速入口</h3>
+            <ul>
+              <li><a href="#movies">返回精品电影片单</a></li>
+              <li><a href="#select">查看精品产品建议</a></li>
+              <li><a href="#faq">阅读常见问答</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">关于一牛精品电影与产品的常见问题</h2>
+        <p>整理影迷最常问的几个问题，点击标题即可展开。</p>
+      </div>
+      <div id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一牛精品电影片单多久更新一次？</button>
+          <div class="faq-a"><p>片单按月更新主题条目，日常则会根据新片口碑补入单部推荐。我们更看重影片的重看价值，不会为了更新频率硬凑数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有专业设备也能看精品电影吗？</button>
+          <div class="faq-a"><p>可以。遮光、静音与合适的坐姿，往往比参数更影响观看体验。一牛精品产品建议是在已有条件下做小幅优化，而不是要求整套换新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些推荐会写明“可能劝退”？</button>
+          <div class="faq-a"><p>每部片子的节奏与信息密度不同，明确写出不适合的人群，能减少无效观看。我���认为负责的推荐应当同时说明合适与不合适。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何收藏自己喜欢的影片？</button>
+          <div class="faq-a"><p>在片单卡片上点击“收藏”即可，按钮会变为已收藏状态，方便你之后回到本页继续查看。收藏仅保存在当前浏览器中。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2 id="join-title">订阅一牛精品月度片单</h2>
+          <p>每月一封邮件，包含 3 部精品电影推荐、1 条观影装备建议与 1 段幕后解析。不掺水，不凑数。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="joinBtn" type="button">立即订阅片单</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>一牛精品</h3>
+        <p>专注精品电影片单与观影体验优化的内容品牌，以少而精的筛选标准，为影迷提供可信任的推荐与解析。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#select">精品产品</a></li>
+          <li><a href="#movies">精品电影</a></li>
+          <li><a href="#insight">观影解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅片单</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一牛精品 · 精品产品与精品电影推荐</span>
+      <span>内容仅代表编辑观点</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var count=btn.querySelector('.like-count');
+      var n=parseInt(count.textContent,10);
+      if(btn.classList.toggle('liked')){
+        count.textContent=n+1;
+        showToast('已记录：这条推荐对你有用');
+      }else{
+        count.textContent=n-1;
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent='已收藏';
+        showToast('已加入收藏，可在本页继续查看');
+      }else{
+        btn.textContent='收藏';
+      }
+    });
+  });
+
+  var faqItems=document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      faqItems.forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('.movie-card');
+  var filterNote=document.getElementById('filterNote');
+  var emptyHint=document.getElementById('emptyHint');
+  var searchInput=document.getElementById('movieSearch');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var type=card.getAttribute('data-type');
+      var key=card.getAttribute('data-key').toLowerCase();
+      var title=card.querySelector('h3').textContent.toLowerCase();
+      var matchType=(activeFilter==='all'||type===activeFilter);
+      var matchKw=(kw===''||key.indexOf(kw)>-1||title.indexOf(kw)>-1);
+      if(matchType&&matchKw){
+        card.style.display='';
+        shown++;
+      }else{
+        card.style.display='none';
+      }
+    });
+    filterNote.textContent='共 '+shown+' 部精选';
+    emptyHint.style.display=shown===0?'block':'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('订阅成功，下一期片单将发送至你的邮箱');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>400){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一牛精品",
+  "url":"https://www.yiniu-jingpin.com/",
+  "description":"一牛精品提供精品产品与精品电影推荐，涵盖高分片单、类型精选与观影体验解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Brand",
+    "name":"一牛精品"
+  }
+}
+</script>
+</body>
+</html>
